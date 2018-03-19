@@ -1,0 +1,2 @@
+1. Set and export `HMD_USECDN` environment variable with value `false` by editing docker-compose.yml and add `HMD_USECDN=false` under services: app: environment
+1. Run `docker-compose up` to recreate the container
